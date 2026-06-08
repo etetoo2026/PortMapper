@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "portmapper"
+version = "1.0.0"
+description = "Async port scanner with service fingerprinting"
+requires-python = ">=3.11"
+dependencies = ["click>=8", "rich>=13"]
+
+[project.scripts]
+portmapper = "portmapper.cli:main"
