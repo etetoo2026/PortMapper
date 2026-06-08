@@ -7,8 +7,9 @@ Scans a host or CIDR range for open TCP ports using Python's `asyncio` for high-
 
 ## Quick Start
 ```bash
-git clone https://github.com/yourusername/PortMapper
-pip install -r requirements.txt
+git clone https://github.com/MrHassan2027/PortMapper
+cd PortMapper
+pip install -e .
 
 python -m portmapper 192.168.1.1               # scan common ports
 python -m portmapper 192.168.1.0/24 -p 1-1000  # CIDR range, port range
